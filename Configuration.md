@@ -1,7 +1,3 @@
-# Configuration and how to find the appropriate values
-
-
-
 ## DEFAULT
 **Most of these values are REQUIRED if you intend to use these services**
 
