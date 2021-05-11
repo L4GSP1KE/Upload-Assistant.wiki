@@ -1,4 +1,4 @@
-# Discord Bot Mode
+
 ## If you wish to use discord bot mode, you must do a few things first:
 
 * Create/Obtain a Discord Server where you have the permissions to:
