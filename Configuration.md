@@ -15,6 +15,9 @@
       * Notes: 20MB Cap.
     * ptpimg
 
+* Upload to tracker anonymously: `anon` **REQUIRED**
+  * `"True"` for anonymous uploads
+ 
 * Default number of screenshots per upload: `screens` **REQUIRED**
   * Recommended value = 6
 
