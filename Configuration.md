@@ -32,7 +32,9 @@
 
 
 ## Torrent Clients
-**Only ONE client is REQUIRED, but if you have more, you can switch easily by changing the `default_torrent_client` or calling --client [NAME] while uploading**
+**This field is REQUIRED and only ONE is needed, but if you have more, you can switch easily by changing the `default_torrent_client` or calling --client [NAME] while uploading.**
+
+If you wish to add to your client manually use `none`.
 
 If you have only one client, I recommend just editing the sample config for your client.
 **After editing, set the `default_torrent_client` setting to your client's name
