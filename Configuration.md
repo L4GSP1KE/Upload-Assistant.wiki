@@ -86,6 +86,14 @@ If you have only one client, I recommend just editing the sample config for your
           },
     ```
 
+* Example watch folder config:
+
+   ```
+   "NAME" : {
+              "torrent_client" : "watch",
+              "watch_folder" : "/Path/To/Watch/Folder"
+          },
+    ```
 
 
 ## Discord
