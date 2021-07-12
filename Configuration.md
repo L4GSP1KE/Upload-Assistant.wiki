@@ -21,17 +21,29 @@
 * Default number of screenshots per upload: `screens` **REQUIRED**
   * Recommended value = 6
 
-* Site API keys and Announce URLs: e.g. `blu_api` **REQUIRED**
-  * API keys are usually found in your security settings.
-  * Announce URLs are usually found on the upload page.
-
 * Default torrent client: `default_torrent_client` **REQUIRED**
   * The default torrent client you'd like to use.
   * Values for this will be set in the Torrent Clients section below.
 
 
 
+## Trackers
 
+* Default Trackers: `default_trackers` **REQUIRED**
+  * A comma separated list of trackers to upload to
+
+* API Key: `api_key`
+  * Your API key for each respective site
+  * Used to upload and check for potential duplicates
+  * Most commonly found in your security settings
+
+* Announce Url: `announce_url`
+  * Your custom announce url
+  * Most commonly found on the site's upload page
+
+* Draft Default: `draft_default`
+  * If the site has a draft system, setting `"True"` will send to drafts by default
+  * Setting `"False"` will go live by default
 
 
 ## Torrent Clients
