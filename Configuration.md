@@ -13,6 +13,8 @@
       * Notes: 100MB Cap, no need to signup to get api key, however there are reports of ip bans if used for mass uploading.
     * pstorage
       * Notes: 20MB Cap.
+    * imgbox
+      * Notes: 10MB Cap.
     * ptpimg
 
 * Upload to tracker anonymously: `anon` **REQUIRED**
