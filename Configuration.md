@@ -10,13 +10,13 @@
     * imgbb
       * Notes: 32MB Cap, easy to signup and get your api key.
     * freeimage.host
-      * Notes: 100MB Cap, no need to signup to get api key, however there are reports of ip bans if used for mass uploading.
+      * Notes: 100MB Cap, no need to signup to get api key, however there are reports of ip bans if used for mass uploading. Good as a backup.
     * pstorage
       * Notes: 20MB Cap.
     * imgbox
-      * Notes: 10MB Cap.
+      * Notes: 10MB Cap. Recommended.
     * ptpimg
-
+      * Recommended if you have access
 * Upload to tracker anonymously: `anon` **REQUIRED**
   * `"True"` for anonymous uploads
  
