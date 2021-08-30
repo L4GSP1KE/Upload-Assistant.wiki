@@ -8,7 +8,7 @@
   * Only one image host is **REQUIRED**, but extras are nice to have.
   * Acceptable values for `img_host_x` are:
     * imgbb
-      * Notes: 32MB Cap, easy to signup and get your api key.
+      * Notes: 32MB Cap, easy to signup and get your api key. Kinda slowish
     * freeimage.host
       * Notes: 100MB Cap, no need to signup to get api key, however there are reports of ip bans if used for mass uploading. Good as a backup.
     * pstorage
