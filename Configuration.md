@@ -64,6 +64,7 @@ If you have only one client, I recommend just editing the sample config for your
   * If this script and your client are running on the same system, set these values to paths that don't exist OR make them the same
 
 * Example rtorrent config:
+  * NOTE: If your password has special characters, url encode it at [https://www.urlencoder.org/](https://www.urlencoder.org/)
 
   ```
   "NAME" : {
