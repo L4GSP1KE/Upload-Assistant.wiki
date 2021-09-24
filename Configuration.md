@@ -61,7 +61,7 @@ If you have only one client, I recommend just editing the sample config for your
   * These are used if the path to your data is different than what your client sees. e.g. "D:\Downloads" on the system running the script and "/data/downloads" on the system running your client
   * If this script and your client are running on the same system, set these values to paths that don't exist OR make them the same
 
-* Example rtorrent config:
+* Example rtorrent w/ rutorrent config:
   * NOTE: If your password has special characters, url encode it at [https://www.urlencoder.org/](https://www.urlencoder.org/)
   * Your rtorrent_url may vary depending on your setup, here are some that are working. You most likely will use one of/a variation of these:
     * seedhost/swizzin with domains: `https://user:password@server1234.domain.tld:443/username/rutorrent/plugins/httprpc/action.php`
