@@ -63,6 +63,12 @@ If you have only one client, I recommend just editing the sample config for your
 
 * Example rtorrent config:
   * NOTE: If your password has special characters, url encode it at [https://www.urlencoder.org/](https://www.urlencoder.org/)
+  * Your rtorrent_url may vary depending on your setup, here are some that are working. You most likely will use one of/a variation of these:
+    * seedhost/swizzin with domains: `https://user:password@server1234.domain.tld:443/username/rutorrent/plugins/httprpc/action.php`
+    * usb : `https://user:password@server.domain.tld:443/RPC2`
+    * `https://user:password@127.0.0.1/rutorrent/plugins/httprpc/action.php`
+
+
 
   ```
   "NAME" : {
