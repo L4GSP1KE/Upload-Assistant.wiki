@@ -71,6 +71,7 @@ If you have only one client, I recommend just editing the sample config for your
 
 
 
+
   ```
   "NAME" : {
               "torrent_client" : "rtorrent",
