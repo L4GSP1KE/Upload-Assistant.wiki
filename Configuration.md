@@ -67,7 +67,6 @@ If you have only one client, I recommend just editing the sample config for your
     * seedhost/swizzin with domains: `https://user:password@server1234.domain.tld:443/username/rutorrent/plugins/httprpc/action.php`
     * usb : `https://user:password@server.domain.tld:443/RPC2`
     * `https://user:password@127.0.0.1/rutorrent/plugins/httprpc/action.php`
-  * A good way to test these is to navigate to them in your browser, once you reach a page that just says `false`, that should work
 
 
 
