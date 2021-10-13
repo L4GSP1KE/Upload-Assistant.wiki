@@ -22,7 +22,7 @@
   * Recommended value = 6
 
 * Default torrent client: `default_torrent_client` **REQUIRED**
-  * The default torrent client you'd like to use.
+  * The "NAME" of the torrent client you'd like to use by default.
   * Values for this will be set in the Torrent Clients section below.
 
 
