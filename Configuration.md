@@ -56,6 +56,7 @@ If you wish to add to your client manually use `none`.
 If you have only one client, I recommend just editing the sample config for your client.
 **After editing, set the `default_torrent_client` setting to your client's name
 
+NOTE: If using Windows paths, change `\` into `\\`. For example `C:\Downloads\TV` should be `C:\\Downloads\\TV`  
 
 * Each client has a `remote_path` and `local_path` option:
   * These are used if the path to your data is different than what your client sees. e.g. "D:\Downloads" on the system running the script and "/data/downloads" on the system running your client
