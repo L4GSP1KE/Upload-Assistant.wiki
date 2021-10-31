@@ -22,7 +22,7 @@
     * Go to the OAuth2 page for your application (sidebar)
     * Copy the `CLIENT ID`
     * Replace your `CLIENT ID` with the one in the URL below:
-        * https://discord.com/oauth2/authorize?client_id=123456789123456789&scope=bot
+        * https://discord.com/oauth2/authorize?client_id=123456789123456789&scope=bot&permissions=388160
     * Visit the modified URL in your browser and add your Bot to your Discord Server
     
 
