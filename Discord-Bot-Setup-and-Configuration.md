@@ -22,7 +22,7 @@
     * Go to the OAuth2 page for your application (sidebar)
     * Copy the `CLIENT ID`
     * Replace your `CLIENT ID` with the one in the URL below:
-        * https://discord.com/oauth2/authorize?client_id=123456789123456789&scope=bot&permissions=388160
+        * https://discord.com/oauth2/authorize?client_id= `123456789123456789` &scope=bot&permissions=388160
     * Visit the modified URL in your browser and add your Bot to your Discord Server
     
 
@@ -38,6 +38,6 @@
     * `search_dir` is a path to your downloads directory. This is used as the place to search when using !search.
     * `discord_emojis`:
         * By default I have unicode emojis since they work on any server.
-        * If you wish to use custom emojis, first add them to your server and then find their id by sending them in chat prefixed by a \ e.g.(\:emoji:). If done correctly you will see something that looks like `<:emoji:123456789>`. Copy and paste that into your configuration. 
+        * If you wish to use custom emojis, first add them to your server and then find their id by sending them in chat prefixed by a \ (`\:emoji:`). If done correctly you will see something that looks like `<:emoji:123456789>`. Copy and paste that into your configuration. 
 
  
