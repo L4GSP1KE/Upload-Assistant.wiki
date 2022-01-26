@@ -56,11 +56,26 @@ If you wish to add to your client manually use `none`.
 If you have only one client, I recommend just editing the sample config for your client.
 **After editing, set the `default_torrent_client` setting to your client's name
 
-NOTE: If using Windows paths, change `\` into `\\`. For example `C:\Downloads\TV` should be `C:\\Downloads\\TV`  
+NOTE: If using Windows paths, change `\` into `\\`. For example `C:\Downloads\TV` should be `C:\\Downloads\\TV`  or use r-strings `r'E:\\'`
 
 * Each client has a `remote_path` and `local_path` option:
   * These are used if the path to your data is different than what your client sees. e.g. "D:\Downloads" on the system running the script and "/data/downloads" on the system running your client
   * If this script and your client are running on the same system, set these values to paths that don't exist OR make them the same
+    ```
+    "local_path" : r"M:\Seeding",
+    "remote_path" : r"M:\Seeding"
+    ```
+   OR if you have multiple remote path mappings:
+    ```
+    "local_path" : [
+        r'E:\Path1",
+        r'F:\Path2"
+        ],
+    "remote_path" : [
+        '/data/downloads1'
+        '/data/downloads2'
+        ],
+    ```
 
 * Example rtorrent w/ rutorrent config:
   * NOTE: If your password has special characters, url encode it at [https://www.urlencoder.org/](https://www.urlencoder.org/)
@@ -76,9 +91,6 @@ NOTE: If using Windows paths, change `\` into `\\`. For example `C:\Downloads\TV
   "NAME" : {
               "torrent_client" : "rtorrent",
               "rtorrent_url" : "https://user:password@server.host.tld:443/username/rutorrent/plugins/httprpc/action.php",
-
-              "local_path" : "/LocalPath",
-              "remote_path" : "/RemotePath"
           },
   ```
 
@@ -91,9 +103,6 @@ NOTE: If using Windows paths, change `\` into `\\`. For example `C:\Downloads\TV
               "qbit_port" : "8080",
               "qbit_user" : "username",
               "qbit_pass" : "password",
-
-              "local_path" : "/LocalPath",
-              "remote_path" : "/RemotePath"
           },
   ```
 
@@ -106,9 +115,6 @@ NOTE: If using Windows paths, change `\` into `\\`. For example `C:\Downloads\TV
               "deluge_port" : "8080",
               "deluge_user" : "username",
               "deluge_password" : "password",
-
-              "local_path" : "/LocalPath",
-              "remote_path" : "/RemotePath"
           },
     ```
 
