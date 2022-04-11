@@ -43,6 +43,11 @@
   * If the site has a draft system, setting `"True"` will send to drafts by default
   * Setting `"False"` will go live by default
 
+* Anonymous: `anon` **OPTIONAL**
+  * This is the ability to upload anonymous, on a per-tracker basis.
+  * You will need to uncomment this line for it to take effect 
+  * Setting `"False"` will upload publicly
+  * Setting `"True"` will upload anonymously
 
 ## Torrent Clients
 **This field is REQUIRED and only ONE is needed, but if you have more, you can switch easily by changing the `default_torrent_client` or calling --client [NAME] while uploading.**
