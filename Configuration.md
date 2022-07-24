@@ -83,7 +83,7 @@ NOTE: If using Windows paths, change `\` into `\\`. For example `C:\Downloads\TV
   * Your rtorrent_url may vary depending on your setup, here are some that are working. You most likely will use one of/a variation of these:
     * seedhost/swizzin with domains: `https://user:password@server1234.domain.tld:443/username/rutorrent/plugins/httprpc/action.php`
     * usb : `https://user:password@server.domain.tld:443/RPC2`
-    * whatbox : `https://user:(Your password)@server.whatbox.ca:443/xmlrpc`
+    * [whatbox](https://whatbox.ca/wiki/Using_XMLRPC_with_Python) : `https://user:(Your password)@server.whatbox.ca:443/xmlrpc`
     * `https://user:password@127.0.0.1/rutorrent/plugins/httprpc/action.php`
 
 
