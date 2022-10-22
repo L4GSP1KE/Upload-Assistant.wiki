@@ -18,6 +18,17 @@ docker run --rm -it --network=host \
 -v /full/path/to/BT_backup:/BT_backup \
 ghcr.io/l4gsp1ke/upload-assistant:master /downloads/somefile(s) -other -normal -params
 ```
+
+## What if I want to utilize re-using torrents and I use qbit?
+Add another -v line to your command to expose your session folder, and set the path in your config to /session
+```
+docker run --rm -it --network=host \
+-v /full/path/to/config.py:/Upload-Assistant/data/config.py \
+-v /full/path/to/downloads:/downloads \
+-v /full/path/to/session/folder:/session \
+ghcr.io/l4gsp1ke/upload-assistant:master /downloads/somefile(s) -other -normal -params
+```
+
 ## What is docker?
 Google is your friend
 
