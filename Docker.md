@@ -5,7 +5,8 @@ Usage?
 -v /full/path/to/config.py:/Upload-Assistant/data/config.py \
 -v /full/path/to/BT_backup:/BT_backup \
 -v /full/path/to/downloads:/downloads \
-ghcr.io/l4gsp1ke/upload-assistant:master /downloads/somefile(s) -th sometorrenthash```
+ghcr.io/l4gsp1ke/upload-assistant:master /downloads/somefile(s) -th sometorrenthash
+```
 
 What is docker?
 Google is your friend
