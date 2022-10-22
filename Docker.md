@@ -36,7 +36,13 @@ Google is your friend
 `docker pull ghcr.io/l4gsp1ke/upload-assistant:master`
 
 ## How do I grab an image of a specific commit?
-Dig through here.  https://github.com/L4GSP1KE/Upload-Assistant/pkgs/container/upload-assistant/versions?filters%5Bversion_type%5D=untagged I can modify it to tag every image with commit-id if requested, just haven't bothered with it.
+```
+docker run --rm -it --network=host \
+-v /full/path/to/config.py:/Upload-Assistant/data/config.py \
+-v /full/path/to/downloads:/downloads \
+ghcr.io/l4gsp1ke/upload-assistant:abc123/downloads/path/to/content -other -normal -params
+```
+Where abc123 is the first 6 digits of the hash of the commit
 
 ## Can I use this with Docker on Windows?
 Yes but this is a linux container so make sure you are running in that mode.  Forewarning Docker on Windows is funky and certain features aren't implemented like mounting singular files as a volume, using paths that contain spaces in a volume, and lots more so you are on your own.  You will not receive help trying to get it to work.
