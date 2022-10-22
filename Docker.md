@@ -43,3 +43,6 @@ Yes but this is a linux container so make sure you are running in that mode.  Fo
 
 ## The command for running is really long and I dont want to type it.
 Make an alias or a function or something.
+
+## Can I utilize the -vs/--vapoursynth parameter?
+No I did not feel like bloating the docker image even more for something that probably gets almost 0 usage
