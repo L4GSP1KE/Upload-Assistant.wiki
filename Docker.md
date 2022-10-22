@@ -1,1 +1,1 @@
-There is a docker image available for L4G Upload Assistant that is automatically built within a few minutes of each commit.
+There is a docker image available for Upload-Assistant that is automatically built within a few minutes of each commit.
