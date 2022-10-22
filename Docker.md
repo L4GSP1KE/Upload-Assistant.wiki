@@ -45,4 +45,4 @@ Yes but this is a linux container so make sure you are running in that mode.  Fo
 Make an alias or a function or something.
 
 ## Can I utilize the -vs/--vapoursynth parameter?
-No.  The base docker image of alpine does not include vapoursynth in its package manager and building or cloning into python directory and configuring was decided to not be worth the extra complexity for something that gets almost 0 usage (assuming).  If my assumption is incorrect let me know :P
+No.  The base docker image of alpine does not include vapoursynth in its package manager and building itself or cloning into python directory and configuring was decided to not be worth the extra complexity for something that gets almost 0 usage (assuming) and would probably break regularly.  If my assumption is incorrect let me know :P
