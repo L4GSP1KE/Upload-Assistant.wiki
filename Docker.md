@@ -5,7 +5,7 @@ There is a docker image available for Upload-Assistant that is automatically bui
 docker run --rm -it --network=host \
 -v /full/path/to/config.py:/Upload-Assistant/data/config.py \
 -v /full/path/to/downloads:/downloads \
-ghcr.io/l4gsp1ke/upload-assistant:master /downloads/somefile(s) -other -normal -params
+ghcr.io/l4gsp1ke/upload-assistant:master /downloads/path/to/content -other -normal -params
 ```
 The paths in your config file need to refer to paths inside the docker image, same with path provided for file.  May need to utilize remote path mapping for your client.
 
@@ -16,7 +16,7 @@ docker run --rm -it --network=host \
 -v /full/path/to/config.py:/Upload-Assistant/data/config.py \
 -v /full/path/to/downloads:/downloads \
 -v /full/path/to/BT_backup:/BT_backup \
-ghcr.io/l4gsp1ke/upload-assistant:master /downloads/somefile(s) -other -normal -params
+ghcr.io/l4gsp1ke/upload-assistant:master /downloads/path/to/content -other -normal -params
 ```
 
 ## What if I want to utilize re-using torrents and I use rtorrent/rutorrent?
@@ -26,7 +26,7 @@ docker run --rm -it --network=host \
 -v /full/path/to/config.py:/Upload-Assistant/data/config.py \
 -v /full/path/to/downloads:/downloads \
 -v /full/path/to/session/folder:/session \
-ghcr.io/l4gsp1ke/upload-assistant:master /downloads/somefile(s) -other -normal -params
+ghcr.io/l4gsp1ke/upload-assistant:master /downloads/path/to/content -other -normal -params
 ```
 
 ## What is docker?
