@@ -19,7 +19,7 @@ docker run --rm -it --network=host \
 ghcr.io/l4gsp1ke/upload-assistant:master /downloads/somefile(s) -other -normal -params
 ```
 
-## What if I want to utilize re-using torrents and I use qbit?
+## What if I want to utilize re-using torrents and I use rtorrent/rutorrent?
 Add another -v line to your command to expose your session folder, and set the path in your config to /session
 ```
 docker run --rm -it --network=host \
