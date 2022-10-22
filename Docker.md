@@ -35,7 +35,7 @@ Google is your friend
 ## How do I update the docker image? 
 `docker pull ghcr.io/l4gsp1ke/upload-assistant:master`
 
-## How do I grab an image of a specific commit?
+## How do I use an image of a specific commit?
 ```
 docker run --rm -it --network=host \
 -v /full/path/to/config.py:/Upload-Assistant/data/config.py \
