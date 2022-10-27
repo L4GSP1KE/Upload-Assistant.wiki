@@ -40,7 +40,7 @@ Google is your friend
 docker run --rm -it --network=host \
 -v /full/path/to/config.py:/Upload-Assistant/data/config.py \
 -v /full/path/to/downloads:/downloads \
-ghcr.io/l4gsp1ke/upload-assistant:abc123/downloads/path/to/content -other -normal -params
+ghcr.io/l4gsp1ke/upload-assistant:abc123 /downloads/path/to/content -other -normal -params
 ```
 Where abc123 is the first 6 digits of the hash of the commit
 
