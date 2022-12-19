@@ -53,14 +53,13 @@ Make an alias or a function or something.  Will depend on OS.  I use
 function upload(){
         # save args as array and expand each element inside of ""
         args=("$@")
-        args="/downloads/$args"
         args="${args[@]@Q}"
         echo $args
         docker pull ghcr.io/l4gsp1ke/upload-assistant:master
         eval "docker run --rm -it --network=host -v /full/path/to/config.py:/Upload-Assistant/data/config.py -v /full/path/to/downloads:/downloads -v /full/path/to/BT_backup:/BT_backup ghcr.io/l4gsp1ke/upload-assistant:master ${args}"
 }
 ```
-FYI that appends `/downloads/` to the first parameter (path) so I just type `upload filename` and it updates and runs.  This prints out the parameters passed as well so you can see for sure what is happening.
+This prints out the parameters passed as well so you can see for sure what is happening.
 
 ## Can I utilize the -vs/--vapoursynth parameter?
 No.  The base docker image of alpine does not include vapoursynth in its package manager and building it or downloading portable version into python directory and configuring was decided to not be worth the extra complexity for something that probably gets very little usage and would probably break regularly.  If this is important to you let us know.
