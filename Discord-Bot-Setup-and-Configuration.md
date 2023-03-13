@@ -1,3 +1,10 @@
+# DISCORD BOT IS OUTDATED AND CURRENTLY NOT SUPPORTED.
+***
+
+
+
+
+
 
 ## If you wish to use discord bot mode, you must do a few things first:
 
